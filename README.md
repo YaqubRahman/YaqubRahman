@@ -4,9 +4,9 @@
 </div>
 
 # 
- - 🎓 I'm a second year undergraduate CS student
+ - 🎓 I'm a final year undergraduate CS student
  - 📜 I have experience in Python, Java, Kotlin, TypeScript, Javascript, C++, MySQL, React and more! 
- - 🧬 Currently exploring neural networks with TensorFlow and Keras alongside RAG systems
+ - 🧬 Currently exploring Go, concurrency and RPC/gRPC
 #
 
 <div align="center">
