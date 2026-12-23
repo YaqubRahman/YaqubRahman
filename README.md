@@ -6,7 +6,7 @@
 # 
  - 🎓 I'm a final year undergraduate CS student
  - 📜 I have experience in Python, Java, Kotlin, TypeScript, Javascript, C++, MySQL, React and more! 
- - 🧬 Currently exploring Go, concurrency and RPC/gRPC
+ - 🧬 Currently building [BrickBreeze](https://brickbreeze.com/)
 #
 
 <div align="center">
