@@ -5,8 +5,8 @@
 
 # 
  - 🎓 I'm a final year undergraduate CS student
- - 📜 I have experience in Python, Java, Kotlin, TypeScript, Javascript, C++, MySQL, React and more! 
- - 🧬 Currently building [BrickBreeze](https://brickbreeze.com/)
+ - 📜 I have experience in Python, Java, TypeScript, C++ and much more! 
+ - 🧬 Currently building [BrickBreeze](https://brickbreeze.com/) and some other bits n bobs
 #
 
 <div align="center">
